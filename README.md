@@ -8,7 +8,7 @@
 ![Google Hack Brasil 2026](https://img.shields.io/badge/Google_Hack_Brasil-2026-4285F4?logo=google&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Protótipo_Funcional-2E7D32)
 
-> 🌐 **Versão online (em breve):** em breve o Apoiaí será publicado em um domínio próprio para que qualquer pessoa possa testar diretamente pelo navegador, sem precisar instalar nada. Enquanto isso, siga as [instruções de execução local](#-como-executar-o-projeto).
+ 🌐 **Versão online:** o projeto pode ser executado [online](https://apoiai.vercel.app/), e qualquer pessoa pode testá-lo diretamente no navegador, sem precisar instalar nada.
 
 ---
 
